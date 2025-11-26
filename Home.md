@@ -1,4 +1,4 @@
-
+![image](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional.jpg)
 # Table of Contents
 1. [Professional experience](#Professional-experience)
 2. [Functional Safety Audit & Assessment](#Functional-Safety-Audit-&-Assessment)
@@ -26,7 +26,7 @@ Here is my text
 | col1 text | col2 text | col3 text 
 
 
-![image](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional.jpg)
+
 
 
 
