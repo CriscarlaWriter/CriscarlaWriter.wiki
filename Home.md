@@ -50,6 +50,7 @@
 # Contact
 
 [criscarlag@gmail.com](mailto:criscarlag@gmail.com)
+
 55 71 996067063
 
 ![image](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional%202.jpg)
