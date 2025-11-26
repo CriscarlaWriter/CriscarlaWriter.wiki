@@ -6,7 +6,8 @@
 # Table of Contents
 1. [Professional experience](#Professional-experience)
 2. [Education & Background](#Education-&-Background)
-3. [Contact](#Contact)
+3. [Language](#Language)
+4. [Contact](#Contact)
 
 
 # Professional experience
@@ -33,13 +34,18 @@
 * Investigation of quality field issues related to fluid and lubricants (Example: coolant, brake fluid and power steering fluid)
 
 # Education & Background
-* Systems Engineering Fundamentals | Ford Motor Company –2023
-* Functional Safety | Ford Motor Company –2021
-* Agile Leadership  | Ford Motor Company –2021
-* 6-Sigma Green Belt Certified | Ford Motor Company –2006
-* PhD in Organic Chemistry ** | Federal University of Bahia /2005
-* Master’s Degree of Science**, MSc in Physical Chemistry | Federal University of Bahia /2000
+* Technical Writer | UDEMY - 2025 
+* Systems Engineering Fundamentals | Ford Motor Company – 2023
+* Functional Safety | Ford Motor Company – 2021
+* Agile Leadership  | Ford Motor Company – 2021
+* 6-Sigma Green Belt Certified | Ford Motor Company – 2006
+* PhD in Organic Chemistry ** | Federal University of Bahia - 2005
+* Master’s Degree of Science**, MSc in Physical Chemistry | Federal University of Bahia - 2000
 *Graduate Degree in Applied Chemistr**y | UNEB – 1999
+
+# Language
+* English - Advanced
+* Portuguese- Native
 
 # Contact
 
