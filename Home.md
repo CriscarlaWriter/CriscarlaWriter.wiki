@@ -7,6 +7,9 @@ Here is my text
 | col1 text | col2 text | col3 text 
 
 
+Foto profissional.jpg
+
+
 
 ## Heading 2
 
