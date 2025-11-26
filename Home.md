@@ -7,7 +7,7 @@ Here is my text
 | col1 text | col2 text | col3 text 
 
 
-Foto profissional.jpg
+![alt](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional.jpg)
 
 
 
