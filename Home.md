@@ -11,7 +11,7 @@
 
 
 # Professional experience
-## 2021 - 2025 - FORD - Functional Safety (FuSa) Audit & Assessment - System Engineering - Product Development
+## 2025 - 2021 - FORD - Functional Safety (FuSa) Audit & Assessment - System Engineering - Product Development
 * Project leader for Functional safety Assessment & Audit for Features Development for global product projects, with 37 projects audited in 2025. This activity included the three confirmation measurements required by ISO26262: Confirmation Review, Audit and Assessment.  
 * Contributed with multidisciplinary effort to implement Functional safety process improvements in a systemic way. The cooperation efforts include key stakeholders like Core Team, FuSa Domain leaders, Features Owners, Feature Process team and Feature Delivery leaders. 
 
@@ -39,9 +39,9 @@
 * Functional Safety | Ford Motor Company – 2021
 * Agile Leadership  | Ford Motor Company – 2021
 * 6-Sigma Green Belt Certified | Ford Motor Company – 2006
-* PhD in Organic Chemistry ** | Federal University of Bahia - 2005
-* Master’s Degree of Science**, MSc in Physical Chemistry | Federal University of Bahia - 2000
-*Graduate Degree in Applied Chemistr**y | UNEB – 1999
+* PhD in Organic Chemistry | Federal University of Bahia - 2005
+* Master’s Degree of Science, MSc in Physical Chemistry | Federal University of Bahia - 2000
+*Graduate Degree in Applied Chemistry | UNEB – 1999
 
 # Language
 * English - Advanced
