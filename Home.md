@@ -54,3 +54,7 @@
 55 71 996067063
 
 ![image](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional%202.jpg)
+
+
+
+<img width="1285" height="165" alt="image" src="https://github.com/user-attachments/assets/03d42155-bb3b-4c56-95d7-2b77615a60e8" />
