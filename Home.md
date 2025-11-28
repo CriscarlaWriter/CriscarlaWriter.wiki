@@ -55,6 +55,10 @@
 
 ![image](https://github.com/CriscarlaWriter/Curriculum/blob/main/Foto%20profissional%202.jpg)
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
 
 
-<img width="1285" height="165" alt="image" src="https://github.com/user-attachments/assets/03d42155-bb3b-4c56-95d7-2b77615a60e8" />
